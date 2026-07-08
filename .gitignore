@@ -1,0 +1,5 @@
+.idea
+.venv
+.env
+/check_ip/check_ip_result.csv
+/check_ip/check_ip_result.txt
