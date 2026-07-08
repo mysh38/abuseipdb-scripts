@@ -188,9 +188,6 @@ def main() -> None:
     result_csv = os.path.join(script_dir, "check_ip_result.csv")
     save_results_csv(reports, result_csv)
 
-    print("\nPress Enter to close.")
-    input()
-
 
 if __name__ == "__main__":
     main()
